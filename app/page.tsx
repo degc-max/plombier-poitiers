@@ -4,26 +4,41 @@ export default function Home() {
     <main className="min-h-screen bg-white text-black">
 
       {/* HERO */}
-      <section className="space-y-4">
-        <h1 className="text-3xl font-bold">
-          Fuite d’eau ou canalisation bouchée à Poitiers ?
-          Intervention en moins de 30 minutes 24h/24
-        </h1>
+      <section className="relative bg-gradient-to-br from-blue-900 to-blue-600 text-white py-20 px-6">
 
-        <p className="text-lg">
-          Un plombier local intervient immédiatement chez vous pour stopper la fuite,
-          déboucher vos canalisations et éviter les dégâts.
-        </p>
+        <div className="max-w-5xl mx-auto space-y-6">
 
-        <ul className="text-sm">
-          <li>✔️ Disponible 24h/24 – 7j/7</li>
-          <li>✔️ Intervention rapide à Poitiers et alentours</li>
-          <li>✔️ Devis gratuit avant intervention</li>
-        </ul>
+          <h1 className="text-4xl md:text-5xl font-bold leading-tight">
+            Fuite d’eau ou canalisation bouchée à Poitiers ?
+            <br />
+            <span className="text-yellow-300">
+              Intervention en moins de 30 minutes
+            </span>
+          </h1>
 
-        <a className="bg-gray-400 text-white px-6 py-4 rounded-xl text-lg font-semibold cursor-not-allowed">
-          Numéro bientôt disponible
-        </a>
+          <p className="text-lg md:text-xl text-blue-100">
+            Un plombier local intervient immédiatement pour éviter les dégâts et sécuriser votre logement.
+          </p>
+
+          <ul className="space-y-1 text-sm md:text-base">
+            <li>✔️ Disponible 24h/24 – 7j/7</li>
+            <li>✔️ Intervention rapide à Poitiers</li>
+            <li>✔️ Devis gratuit</li>
+          </ul>
+
+          <div className="flex flex-col sm:flex-row gap-4 pt-4">
+
+            <a className="bg-gray-400 text-white px-6 py-4 rounded-xl text-lg font-semibold cursor-not-allowed">
+              Numéro bientôt disponible
+            </a>
+
+            <a className="bg-white text-blue-700 px-6 py-4 rounded-xl text-lg font-semibold hover:bg-gray-100 transition">
+              Demander un devis
+            </a>
+
+          </div>
+
+        </div>
       </section>
 
 
@@ -107,15 +122,15 @@ export default function Home() {
         >
           Numéro bientôt disponible
         </a>
-        
+
         <h2>Besoin d’un plombier en urgence ?</h2>
 
         <p>Nous intervenons immédiatement à Poitiers et ses alentours.</p>
 
         <a className="bg-blue-600 text-white px-6 py-4 rounded-xl text-lg font-semibold">
-            Demander un devis gratuit
+          Demander un devis gratuit
         </a>
-        
+
       </section>
 
 

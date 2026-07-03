@@ -4,23 +4,29 @@ export default function Home() {
     <main className="min-h-screen bg-white text-black">
 
       {/* HERO */}
-      <section className="text-center py-20 px-4 bg-gray-100">
-        <h1 className="text-4xl md:text-6xl font-bold mb-6">
-          Plombier à Poitiers – Dépannage en urgence 24h/24
+      <section className="space-y-4">
+        <h1 className="text-3xl font-bold">
+          Fuite d’eau ou canalisation bouchée à Poitiers ?
+          Intervention en moins de 30 minutes 24h/24
         </h1>
 
-        <p className="text-lg md:text-xl mb-8 max-w-2xl mx-auto">
-          Vous recherchez un plombier à Poitiers ? Nous intervenons en urgence pour
-          les fuites, canalisations bouchées et pannes de chauffe-eau dans toute
-          l’agglomération de Poitiers. Nous sommes à Poitiers et ses alentours.
+        <p className="text-lg">
+          Un plombier local intervient immédiatement chez vous pour stopper la fuite,
+          déboucher vos canalisations et éviter les dégâts.
         </p>
 
-        <a
-          className="bg-gray-400 text-white px-6 py-4 rounded-xl text-lg font-semibold cursor-not-allowed"
-        >
+        <ul className="text-sm">
+          <li>✔️ Disponible 24h/24 – 7j/7</li>
+          <li>✔️ Intervention rapide à Poitiers et alentours</li>
+          <li>✔️ Devis gratuit avant intervention</li>
+        </ul>
+
+        <a className="bg-gray-400 text-white px-6 py-4 rounded-xl text-lg font-semibold cursor-not-allowed">
           Numéro bientôt disponible
         </a>
       </section>
+
+
       {/* BARRE DE CONFIANCE */}
       <section className="bg-white py-6 border-b text-center text-sm md:text-base">
         <p className="font-medium">

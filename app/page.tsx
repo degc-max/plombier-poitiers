@@ -107,7 +107,19 @@ export default function Home() {
         >
           Numéro bientôt disponible
         </a>
+        
+        <h2>Besoin d’un plombier en urgence ?</h2>
+
+        <p>Nous intervenons immédiatement à Poitiers et ses alentours.</p>
+
+        <a className="bg-blue-600 text-white px-6 py-4 rounded-xl text-lg font-semibold">
+            Demander un devis gratuit
+        </a>
+        
       </section>
+
+
+
       {/* SEO LOCAL */}
       <section className="py-16 px-4 max-w-4xl mx-auto">
         <h2 className="text-2xl font-bold mb-6">
@@ -129,6 +141,8 @@ export default function Home() {
           et 7j/7 pour tous vos besoins.
         </p>
       </section>
+
+
       {/* GOOGLE MAP */}
       <section className="py-16 px-4 text-center bg-gray-100">
         <h2 className="text-3xl font-bold mb-6">

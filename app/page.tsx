@@ -1,7 +1,35 @@
 import { config } from "../config";
+import Image from "next/image";
 export default function Home() {
   return (
     <main className="min-h-screen bg-white text-black">
+
+
+      {/* HEADER */}
+      <header className="bg-white shadow sticky top-0 z-50">
+        <div className="max-w-6xl mx-auto flex justify-between items-center p-4">
+
+          <div className="font-bold text-lg">
+            Plombier Poitiers
+          </div>
+
+          <div className="space-x-6 text-sm">
+
+            <a href="#services" className="hover:text-blue-600">
+              Services
+            </a>
+
+            <a href="#contact" className="hover:text-blue-600">
+              Contact
+            </a>
+
+            <a href="/contact">Contact</a>
+
+          </div>
+
+        </div>
+      </header>
+
 
       {/* HERO */}
       <section className="relative bg-gradient-to-br from-blue-900 to-blue-600 text-white py-20 px-6">
@@ -26,9 +54,9 @@ export default function Home() {
             <li>✔️ Devis gratuit</li>
           </ul>
 
-          <div className="flex flex-col sm:flex-row gap-4 pt-4">
+          <div className="flex flex-col sm:flex-row gap-4 pt-4" >
 
-            <a className="bg-gray-400 text-white px-6 py-4 rounded-xl text-lg font-semibold cursor-not-allowed">
+            <a className="bg-gray-400 text-white px-6 py-4 rounded-xl text-lg font-semibold cursor-not-allowed" >
               Numéro bientôt disponible
             </a>
 
@@ -36,10 +64,27 @@ export default function Home() {
               Demander un devis
             </a>
 
-          </div>
+            <div className="grid md:grid-cols-2 gap-10 items-center max-w-6xl mx-auto">
 
+              <div>
+                {/* ton texte */}
+              </div>
+
+              <Image
+                src="/images/plombier.jpg"
+                alt="Plombier"
+                width={500}
+                height={400}
+                className="rounded-xl shadow-lg hover:scale-105 transition duration-300"
+              />
+
+            </div>
+
+          </div>
         </div>
       </section>
+
+      
 
 
       {/* BARRE DE CONFIANCE */}
@@ -47,6 +92,7 @@ export default function Home() {
         <p className="font-medium">
           ⭐ Noté 4.9/5 sur Google • +200 interventions • Disponible 24h/24
         </p>
+
       </section>
 
       {/* AVIS CLIENTS */}
@@ -54,7 +100,7 @@ export default function Home() {
         <h2 className="text-3xl font-bold mb-10">Ils nous font confiance</h2>
 
         <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-          <div className="p-6 border rounded-xl">
+          <div className="p-6 bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300">
             ⭐⭐⭐⭐⭐
             <p className="mt-4">
               Intervention ultra rapide, fuite réparée en 20 minutes. Je recommande !
@@ -62,7 +108,7 @@ export default function Home() {
             <p className="mt-2 font-semibold">– Marie L.</p>
           </div>
 
-          <div className="p-6 border rounded-xl">
+          <div className="p-6 bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300">
             ⭐⭐⭐⭐⭐
             <p className="mt-4">
               Disponible même le dimanche, très pro et prix correct.
@@ -70,13 +116,15 @@ export default function Home() {
             <p className="mt-2 font-semibold">– Julien R.</p>
           </div>
 
-          <div className="p-6 border rounded-xl">
+          <div className="p-6 bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300">
             ⭐⭐⭐⭐⭐
             <p className="mt-4">
               Chauffe-eau réparé rapidement, service impeccable.
             </p>
             <p className="mt-2 font-semibold">– Sophie D.</p>
           </div>
+          <section className="py-5 px-6"></section>
+          <div className="max-w-5xl mx-auto"></div>
         </div>
       </section>
 
@@ -85,15 +133,15 @@ export default function Home() {
         <h2 className="text-3xl font-bold mb-10">Nos services</h2>
 
         <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-          <div className="p-6 bg-white rounded-xl shadow">
+          <div className="p-6 bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
             🚰 Dépannage fuite d’eau
           </div>
 
-          <div className="p-6 bg-white rounded-xl shadow">
+          <div className="p-6 bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
             🚽 Débouchage canalisation
           </div>
 
-          <div className="p-6 bg-white rounded-xl shadow">
+          <div className="p-6 bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
             🔥 Réparation chauffe-eau
           </div>
         </div>
@@ -104,32 +152,42 @@ export default function Home() {
         ✔ Intervention rapide
         ✔ Devis gratuit
         ✔ Garantie satisfaction
+        <section className="py-5 px-6"></section>
+        <div className="max-w-5xl mx-auto"></div>
       </div>
 
       {/* URGENCE */}
-      <section className="py-16 px-4 text-center">
-        <h2 className="text-3xl font-bold mb-6">
-          Intervention en moins de 30 minutes
-        </h2>
+      <section className="py-20 px-6 text-center bg-blue-50">
 
-        <p className="max-w-2xl mx-auto mb-8">
-          Nos plombiers sont disponibles immédiatement sur Poitiers et ses alentours.
-          Nous garantissons une intervention rapide, même en soirée et week-end.
-        </p>
+        <div className="max-w-3xl mx-auto space-y-6">
 
-        <a
-          className="bg-gray-400 text-white px-6 py-4 rounded-xl text-lg font-semibold cursor-not-allowed"
-        >
-          Numéro bientôt disponible
-        </a>
+          <h2 className="text-3xl font-bold">
+            Intervention en moins de 30 minutes
+          </h2>
 
-        <h2>Besoin d’un plombier en urgence ?</h2>
+          <p className="text-lg">
+            Nos plombiers interviennent immédiatement à Poitiers et alentours,
+            même le soir et le week-end.
+          </p>
 
-        <p>Nous intervenons immédiatement à Poitiers et ses alentours.</p>
+          {/* BOUTONS */}
+          <div className="flex flex-col sm:flex-row justify-center gap-4 pt-4">
 
-        <a className="bg-blue-600 text-white px-6 py-4 rounded-xl text-lg font-semibold">
-          Demander un devis gratuit
-        </a>
+            <a
+              className="bg-gray-400 text-white px-6 py-4 rounded-xl text-lg font-semibold cursor-not-allowed"
+            >
+              Numéro bientôt disponible
+            </a>
+
+            <a
+              className="bg-blue-600 text-white px-6 py-4 rounded-xl text-lg font-semibold hover:bg-blue-700 hover:scale-105 transition duration-300"
+            >
+              Demander un devis gratuit
+            </a>
+
+          </div>
+
+        </div>
 
       </section>
 
@@ -159,16 +217,16 @@ export default function Home() {
 
 
       {/* GOOGLE MAP */}
-      <section className="py-16 px-4 text-center bg-gray-100">
-        <h2 className="text-3xl font-bold mb-6">
+      <section className="py-16 px-4 text-center bg-gray-100" >
+        <h2 className="text-3xl font-bold mb-6" >
           Zone d’intervention
         </h2>
 
-        <p className="mb-8">
+        <p className="mb-8" >
           Nous intervenons rapidement à Poitiers et dans toute son agglomération.
         </p>
 
-        <div className="max-w-4xl mx-auto">
+        <div className="p-6 bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300">
           <iframe
             src="https://www.google.com/maps?q=Poitiers&output=embed"
             width="100%"
@@ -179,6 +237,30 @@ export default function Home() {
         </div>
       </section>
 
+      <footer className="py-10 text-center text-sm text-gray-500 border-t mt-10">
+        <div className="space-x-6">
+          <a href="/mentions-legales" className="hover:underline">
+            Mentions légales
+          </a>
+
+          <a href="/contact" className="hover:underline">
+            Contact
+          </a>
+        </div>
+      </footer>
+
+
+
+      <a
+        href="tel:test"
+        className="fixed bottom-6 right-6 bg-green-500 text-white px-5 py-4 rounded-full shadow-lg hover:scale-110 transition"
+      >
+        📞
+      </a>
+
     </main>
+
+
+
   );
 }

@@ -16,10 +16,9 @@ export default function Home() {
         </p>
 
         <a
-          href="tel:0600000000"
-          className="bg-blue-600 text-white px-6 py-4 rounded-xl text-lg font-semibold hover:bg-blue-700"
+          className="bg-gray-400 text-white px-6 py-4 rounded-xl text-lg font-semibold cursor-not-allowed"
         >
-          📞 Appeler maintenant
+          Numéro bientôt disponible
         </a>
       </section>
       {/* BARRE DE CONFIANCE */}
@@ -98,10 +97,9 @@ export default function Home() {
         </p>
 
         <a
-          href="tel:0600000000"
-          className="bg-red-600 text-white px-6 py-4 rounded-xl text-lg font-semibold hover:bg-red-700"
+          className="bg-gray-400 text-white px-6 py-4 rounded-xl text-lg font-semibold cursor-not-allowed"
         >
-          🚨 Urgence ? Appelez maintenant
+          Numéro bientôt disponible
         </a>
       </section>
       {/* SEO LOCAL */}
